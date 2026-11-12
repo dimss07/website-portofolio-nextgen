@@ -5,16 +5,16 @@ export const settings = {
   intensity: 1,
 
   // Jumlah partikel latar belakang per jenis perangkat
-  particles: { desktop: 1800, tablet: 900, mobile: 350 },
+  particles: { desktop: 1800, tablet: 900, mobile: 500 },
 
   // Jumlah objek geometri melayang (instancing)
-  floatingObjects: { desktop: 27, tablet: 15, mobile: 9 },
+  floatingObjects: { desktop: 27, tablet: 15, mobile: 20 },
 
   // Jumlah titik pada cangkang partikel di sekitar core
-  coreSparkles: { desktop: 260, tablet: 160, mobile: 90 },
+  coreSparkles: { desktop: 260, tablet: 160, mobile: 150 },
 
   // Durasi minimum loading screen (detik)
-  loadingDuration: 2.6,
+  loadingDuration: 4.0,
 }
 
 // Kalikan nilai jarak/kekuatan dengan intensitas
