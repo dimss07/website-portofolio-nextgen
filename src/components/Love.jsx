@@ -34,7 +34,7 @@ export default function Love() {
 
       <div className="section__inner">
         <p className="shead__label mono love__label" data-reveal="up"><span>♥</span> / {love.label}</p>
-        <SplitText as="h2" className="h2 love__title" text={'SEMESTAAAKUUUU.'} reveal />
+        <SplitText as="h2" className="h2 love__title" text={'SEMESTAAAKUUUU ♥ .'} reveal />
 
         <div className="love__grid">
           <div className="love__text">
