@@ -8,7 +8,7 @@ export const love = {
   url: 'https://firstportfolioamayy.vercel.app/',
   siteName: 'Website My Favorite Person',
   // Nama panggilan / nama pacar
-  name: 'Sayang',
+  name: 'Amaya',
   message:
     'Di antara semua proyek yang aku bangun, ini yang paling aku banggakan: karya orang yang paling aku sayang. Aku taruh di sini biar semua orang tahu betapa hebatnya dia.',
   // Tanggal jadian (format YYYY-MM-DD). Kosongkan '' untuk menyembunyikan penghitung hari.

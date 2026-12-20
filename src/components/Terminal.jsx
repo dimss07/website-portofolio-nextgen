@@ -5,8 +5,9 @@ import { profile, skills } from '../data/profile.js'
 import { projects } from '../data/projects.js'
 import { prefersReducedMotion } from '../utils/device.js'
 import { useInView } from '../utils/hooks.js'
+import { love } from '../data/love.js'
 
-const COMMANDS = ['whoami', 'skills', 'projects', 'contact']
+const COMMANDS = ['whoami', 'skills', 'projects', 'contact', 'love', ]
 const strip = (url) => url.replace(/^mailto:/, '').replace(/^https?:\/\//, '')
 
 // Output setiap command (array baris)
@@ -20,6 +21,8 @@ function getOutput(cmd) {
       return projects.map((p) => `${p.id}  ${p.title.padEnd(22)} ${p.subtitle}`)
     case 'contact':
       return Object.entries(profile.links).map(([k, v]) => `${k.padEnd(10)} ${strip(v)}`)
+    case 'love':
+      return [love.label, love.name, love.url, love.since]
     case 'help':
       return ['available commands:', ...COMMANDS.map((c) => `  ${c}`)]
     default:
