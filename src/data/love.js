@@ -1,6 +1,6 @@
-// =====================================================
+
 //  SECTION CINTA — edit file ini untuk mengganti isinya
-// =====================================================
+
 export const love = {
   enabled: true,
   label: 'SOMEONE SPECIAL',
