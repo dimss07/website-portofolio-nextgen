@@ -9,6 +9,7 @@ const LINKS = [
   ['ABOUT', '#about'],
   ['PROJECTS', '#projects'],
   ['SKILLS', '#skills'],
+  ['LOVE', '#love'],
   ['CONTACT', '#contact'],
 ]
 

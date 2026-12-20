@@ -10,6 +10,7 @@ import Projects from './components/Projects.jsx'
 import Skills from './components/Skills.jsx'
 import Journey from './components/Journey.jsx'
 import Terminal from './components/Terminal.jsx'
+import Love from './components/Love.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import { setupPageAnimations } from './animations/scrollAnimations.js'
@@ -71,6 +72,7 @@ export default function App() {
         <Skills />
         <Journey />
         <Terminal />
+        <Love />
         <Contact />
       </main>
       <Footer />
