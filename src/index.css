@@ -1088,7 +1088,7 @@ body.has-cursor [data-cursor] {
   width: min(82vw, 620px);
 }
 .journey__title {
-  font-size: clamp(2.8rem, 9vw, 8rem);
+  font-size: clamp(2.8rem, 8vw, 8rem);
 }
 .jintro__hint {
   margin-top: 26px;

@@ -46,7 +46,7 @@ export default function Journey() {
       <div className="journey__track" ref={track}>
         <div className="jintro">
           <p className="shead__label mono"><span>04</span> / JOURNEY</p>
-          <SplitText as="h2" className="h2 journey__title" text="PERJALANAN SAYA" reveal />
+          <SplitText as="h2" className="h2 journey__title" text="MY JOURNEY" reveal />
           <p className="mono jintro__hint">TETAP GESER</p>
         </div>
         {journey.map((item) => (

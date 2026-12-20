@@ -24,7 +24,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer__inner">
-        <p className="mono">© {profile.year} {profile.name}</p>
+        <p className="mono">© {profile.year} Powered By {profile.name}</p>
         <svg ref={orb} className="orb" viewBox="0 0 64 64" role="img" aria-label="Animated logo">
           <ellipse className="orb__ring--a" cx="32" cy="32" rx="28" ry="10" fill="none" stroke="#22d3ee" strokeWidth="1.5" />
           <ellipse className="orb__ring--b" cx="32" cy="32" rx="10" ry="28" fill="none" stroke="#a855f7" strokeWidth="1.5" />
